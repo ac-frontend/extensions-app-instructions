@@ -55,7 +55,7 @@ In the terminal, in your `extensions-app` folder, run:
 ```bash
 git add .
 git commit -m "Practice objects and arrays"
-git push
+git push origin main
 ```
 
 Then open your fork on GitHub and check that your new commit is there.

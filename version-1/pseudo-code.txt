@@ -4,13 +4,19 @@
 
 Fill this out before you write code. This is pseudo-code: outline the actions in plain language. Don't write code yet.
 
-Part 1: Plan your data
+How to use this worksheet:
+  - Copy this whole file into your own project, in the main folder next to package.json. Name it pseudo-code.txt.
+  - Fill out Part 1 before Checkpoint 1. Commit and push it to GitHub.
+  - Fill out Part 2 in the same file before Checkpoint 2. Commit and push it again.
+
+Part 1: Checkpoint 1, plan your card
   1. What does one extension object look like? List its properties.
   2. How will you get the first extension out of the array?
-  3. How will you show every extension in the array?
+  3. What will the page show? List everything, from top to bottom.
+  4. Where does each piece of the card come from?
+  5. How will the logo and the text be laid out inside the card?
 
-Part 2: Plan your card
-  1. What information does a card show?
-  2. What do you need to do to show a line that says whether it is active?
+Part 2: Checkpoint 2, plan all the cards
+  1. How will you show every extension in the array?
+  2. What do you need to do to show a line that says whether each extension is active or inactive?
   3. How will the cards be laid out on the page?
-

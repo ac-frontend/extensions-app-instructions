@@ -63,19 +63,29 @@ Before you write code, look through what is already there. Pay attention to `src
 
 ### ⚙️ Pseudo-code
 
-Fill out the `pseudo-code.txt` file in this folder.
+1. Copy the `pseudo-code.txt` worksheet from this folder into your own project. Put it in the main folder, next to `package.json`.
+2. Fill out **Part 1**.
+3. Commit and push it to GitHub. Your pseudo-code is part of your project, so we can see it in your repo.
 
-### ⚙️ Build the card
+### ⚙️ Build the page
 
+- [ ] A heading that says **Extensions List**
 - [ ] Show the **first** extension in the array as a card
 - [ ] The logo, name and description come from the data
-- [ ] A line of text, built with a **template literal**, says whether the extension is active or inactive
+- [ ] The card is styled with Flexbox
 - [ ] Comments in your code
 
 ### ⚙️ Commit, push and deploy
 
-1. Commit your work with a meaningful message and push it to GitHub.
-2. Deploy your project to Netlify.
+Commit your work with a meaningful message and push it to GitHub:
+
+```bash
+git add .
+git commit -m "Show first extension card"
+git push origin main
+```
+
+Check that your Netlify site shows your latest work. Netlify updates each time you push. If your project is not on Netlify yet, use this [Netlify deploy guide](https://docs.google.com/document/d/18jxCUA0bebCyYaIHy8aaKMgOQH4w5-b-iCGDWpV4K4M/edit?tab=t.wnjg9gbp4moj#heading=h.3phb49r2zlf8).
 
 ---
 
@@ -85,10 +95,13 @@ Fill out the `pseudo-code.txt` file in this folder.
 
 ![Twelve extension cards in rows on a dark blue page](images/all-cards.png)
 
-The cards sit in a Flexbox container and wrap onto new rows. Your layout can be different.
+The cards sit in a Flexbox container and wrap onto new rows. Each card says whether the extension is active or inactive. Your layout can be different.
 
+- [ ] The heading still says **Extensions List**
+- [ ] Part 2 of your pseudo-code is added to your `pseudo-code.txt` file
 - [ ] Every extension in `data.js` shows as a card
 - [ ] The cards are made with a loop, not copied and pasted
+- [ ] Each card has a line of text, built with a **template literal** and **if/else**, that says whether the extension is active or inactive
 - [ ] The cards sit in a Flexbox container and wrap onto new rows
 - [ ] Comments in your code
 - [ ] You committed with meaningful messages, pushed, and deployed
