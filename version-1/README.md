@@ -15,7 +15,6 @@ You will build a React app that:
 **User stories:**
 
 - As a user, I can see a card with an extension's logo, name and description
-- As a user, I can see whether that extension is active or inactive
 - As a user, I can see a card for every extension, not just one
 
 ## 💎 Demo
@@ -95,16 +94,17 @@ Check that your Netlify site shows your latest work. Netlify updates each time y
 
 ![Twelve extension cards in rows on a dark blue page](images/all-cards.png)
 
-The cards sit in a Flexbox container and wrap onto new rows. Each card says whether the extension is active or inactive. Your layout can be different.
+The cards sit in a Flexbox container and wrap onto new rows. Your layout can be different.
 
 - [ ] The heading still says **Extensions List**
 - [ ] Part 2 of your pseudo-code is added to your `pseudo-code.txt` file
 - [ ] Every extension in `data.js` shows as a card
-- [ ] The cards are made with a loop, not copied and pasted
-- [ ] Each card has a line of text, built with a **template literal** and **if/else**, that says whether the extension is active or inactive
+- [ ] The cards are made with `.map`, not copied and pasted
+- [ ] Each card has a **key**
+- [ ] There are no warnings or errors in the console
 - [ ] The cards sit in a Flexbox container and wrap onto new rows
 - [ ] Comments in your code
 - [ ] You committed with meaningful messages, pushed, and deployed
 
-**Bonus:** show a small "Active" badge only on active extensions.
+**Bonus:** show how many extensions there are above the list, using `data.length`.
 

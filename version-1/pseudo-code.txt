@@ -17,6 +17,8 @@ Part 1: Checkpoint 1, plan your card
   5. How will the logo and the text be laid out inside the card?
 
 Part 2: Checkpoint 2, plan all the cards
-  1. How will you show every extension in the array?
-  2. What do you need to do to show a line that says whether each extension is active or inactive?
-  3. How will the cards be laid out on the page?
+  1. How will you go through every extension in the array instead of picking one out?
+  2. What will you call the parameter that holds one extension at a time?
+  3. Which parts of the card change for each extension, and which parts stay the same?
+  4. What will you use for the key, and why does it have to be different for every card?
+  5. How will the cards be laid out on the page so they wrap onto new rows?
