@@ -39,6 +39,9 @@ See the tips and the commit message guide in the [main README](../README.md).
 ### 💎 What it should look like
 
 ![A form with Name, Description and an Active checkbox above the extension cards](images/add-form.png)
+**On a phone**, everything stacks into one column. Your layout has to work at phone width too.
+
+![The same form on a phone, with the fields stacked](images/add-form-mobile.png)
 
 - [ ] A form with a name, a description and an Active checkbox
 - [ ] The form is a component with **controlled inputs**
@@ -58,6 +61,9 @@ See the tips and the commit message guide in the [main README](../README.md).
 Dark mode:
 
 ![The app in dark mode with a nav bar and a button in the top right](images/dark-mode.png)
+**On a phone**, everything stacks into one column. Your layout has to work at phone width too.
+
+![The app in dark mode on a phone](images/dark-mode-mobile.png)
 
 Light mode:
 

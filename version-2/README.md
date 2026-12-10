@@ -41,6 +41,9 @@ See the tips and the commit message guide in the [main README](../README.md).
 ### 💎 What it should look like
 
 ![Twelve extension cards in rows, each with a toggle that is on or off](images/components.png)
+**On a phone**, everything stacks into one column. Your layout has to work at phone width too.
+
+![The same cards stacked in one column on a phone, each with its toggle](images/components-mobile.png)
 
 The cards come from components now, and each one has a toggle. The toggle is red with the circle on the right when the extension is active, and grey with the circle on the left when it is not. It does not do anything when you click it yet. That comes in Checkpoint 2.
 
@@ -48,14 +51,27 @@ The cards come from components now, and each one has a toggle. The toggle is red
 
 Fill out Part 1 of the `pseudo-code.txt` file in this folder.
 
+### 🧱 The components to build
+
+Build these three, each in its own file in the `src/components` folder:
+
+| Component | What it does | What it needs from its parent |
+| --- | --- | --- |
+| `CardList` | Holds the whole list and uses `.map` to make a card for each extension | The extensions |
+| `Card` | One extension: its logo, name, description, and its toggle | One extension's information |
+| `Toggle` | The on/off switch | Whether that extension is active |
+
+How you pass an extension to `Card` is up to you. One prop holding the whole object, or a separate prop for each piece, are both fine.
+
 ### ⚙️ Build
 
-- [ ] At least **three components**, each in the `src/components` folder
+- [ ] The three components above, each in its own file in the `src/components` folder
 - [ ] The data lives in one place and reaches the components through **props**
 - [ ] No extension data is typed inside a component
 - [ ] Every card still shows, with its logo, name and description
 - [ ] Every card has a `Toggle` that looks **on** when the extension is active and **off** when it is not
 - [ ] The toggle's look comes from **conditional rendering**, not from two different components
+- [ ] The layout still works at **phone width**
 - [ ] Comments in your code
 - [ ] You committed with meaningful messages, pushed, and deployed
 
@@ -84,6 +100,9 @@ The circle moves because the container switches between `justify-content: flex-s
 ### 💎 What it should look like
 
 ![Extension cards, each with a Remove button and a toggle, and All, Active and Inactive filter buttons at the top right](images/toggle-remove-filter.png)
+**On a phone**, everything stacks into one column. Your layout has to work at phone width too.
+
+![The same app on a phone, with the filter buttons under the heading and the cards in one column](images/toggle-remove-filter-mobile.png)
 
 Each card has a toggle and a Remove button. The selected filter button looks different from the others.
 
@@ -98,6 +117,7 @@ Fill out Part 2 of the `pseudo-code.txt` file.
 - [ ] Every card has a Remove button that removes that card
 - [ ] Three `Button` components filter the list: All, Active and Inactive
 - [ ] The selected filter button looks different
+- [ ] The layout still works at **phone width**
 - [ ] Comments in your code
 - [ ] You committed with meaningful messages, pushed, and deployed
 
@@ -117,9 +137,10 @@ It is worth knowing both sides. A package saves you time and has been tested by 
 
 ## 🧱 Components
 
-At the very least:
-
-- **`Card`**: one extension
-- **`Button`**: used for Remove and for the filter buttons
-- **`Toggle`**: the on/off switch
+| Component | Added in | What it does |
+| --- | --- | --- |
+| `CardList` | Checkpoint 1 | Holds the whole list and uses `.map` to make a card for each extension |
+| `Card` | Checkpoint 1 | One extension: its logo, name, description, and its toggle |
+| `Toggle` | Checkpoint 1 | The on/off switch |
+| `Button` | Checkpoint 2 | Used for Remove and for the three filter buttons |
 
