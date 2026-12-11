@@ -93,9 +93,9 @@ Check that your Netlify site shows your latest work. Netlify updates each time y
 ### 💎 What it should look like
 
 ![Twelve extension cards in rows on a dark blue page](images/all-cards.png)
-**On a phone**, everything stacks into one column. Your layout has to work at phone width too.
+**At mobile size**, everything stacks into one column. Your layout has to work at mobile size too.
 
-![The same cards stacked in one column on a phone](images/all-cards-mobile.png)
+![The same cards stacked in one column at mobile size](images/all-cards-mobile.png)
 
 The cards sit in a Flexbox container and wrap onto new rows. Your layout can be different.
 
@@ -106,7 +106,7 @@ The cards sit in a Flexbox container and wrap onto new rows. Your layout can be 
 - [ ] Each card has a **key**
 - [ ] There are no errors in the console
 - [ ] The cards sit in a Flexbox container and wrap onto new rows
-- [ ] The layout still works at **phone width**
+- [ ] The layout still works at **mobile size**
 - [ ] Comments in your code
 - [ ] You committed with meaningful messages, pushed, and deployed
 

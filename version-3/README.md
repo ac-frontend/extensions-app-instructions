@@ -39,9 +39,11 @@ See the tips and the commit message guide in the [main README](../README.md).
 ### 💎 What it should look like
 
 ![A form with Name, Description and an Active checkbox above the extension cards](images/add-form.png)
-**On a phone**, everything stacks into one column. Your layout has to work at phone width too.
+**At mobile size**, everything stacks into one column. Your layout has to work at mobile size too.
 
-![The same form on a phone, with the fields stacked](images/add-form-mobile.png)
+![The same form at mobile size, with the fields stacked](images/add-form-mobile.png)
+
+Fill out Part 1 of the `pseudo-code.txt` file before you start.
 
 - [ ] A form with a name, a description and an Active checkbox
 - [ ] The form is a component with **controlled inputs**
@@ -61,9 +63,9 @@ See the tips and the commit message guide in the [main README](../README.md).
 Dark mode:
 
 ![The app in dark mode with a nav bar and a button in the top right](images/dark-mode.png)
-**On a phone**, everything stacks into one column. Your layout has to work at phone width too.
+**At mobile size**, everything stacks into one column. Your layout has to work at mobile size too.
 
-![The app in dark mode on a phone](images/dark-mode-mobile.png)
+![The app in dark mode at mobile size](images/dark-mode-mobile.png)
 
 Light mode:
 
@@ -90,7 +92,7 @@ Fill out Part 2 of the `pseudo-code.txt` file before you start.
 - [ ] A loading message shows while they load
 - [ ] An error message shows if they cannot load
 - [ ] No errors in the browser console
-- [ ] The app looks good on a phone-sized screen
+- [ ] The app looks good at **mobile size**
 - [ ] Your repo has a `README.md` with the app name, what it does, a screenshot and the link to your live site
 - [ ] The code is clean: no unused files, comments where they help
 - [ ] You committed with meaningful messages, pushed, and deployed

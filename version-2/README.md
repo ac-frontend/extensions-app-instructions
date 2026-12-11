@@ -41,9 +41,9 @@ See the tips and the commit message guide in the [main README](../README.md).
 ### 💎 What it should look like
 
 ![Twelve extension cards in rows, each with a toggle that is on or off](images/components.png)
-**On a phone**, everything stacks into one column. Your layout has to work at phone width too.
+**At mobile size**, everything stacks into one column. Your layout has to work at mobile size too.
 
-![The same cards stacked in one column on a phone, each with its toggle](images/components-mobile.png)
+![The same cards stacked in one column at mobile size, each with its toggle](images/components-mobile.png)
 
 The cards come from components now, and each one has a toggle. The toggle is red with the circle on the right when the extension is active, and grey with the circle on the left when it is not. It does not do anything when you click it yet. That comes in Checkpoint 2.
 
@@ -71,7 +71,7 @@ How you pass an extension to `Card` is up to you. One prop holding the whole obj
 - [ ] Every card still shows, with its logo, name and description
 - [ ] Every card has a `Toggle` that looks **on** when the extension is active and **off** when it is not
 - [ ] The toggle's look comes from **conditional rendering**, not from two different components
-- [ ] The layout still works at **phone width**
+- [ ] The layout still works at **mobile size**
 - [ ] Comments in your code
 - [ ] You committed with meaningful messages, pushed, and deployed
 
@@ -100,9 +100,9 @@ The circle moves because the container switches between `justify-content: flex-s
 ### 💎 What it should look like
 
 ![Extension cards, each with a Remove button and a toggle, and All, Active and Inactive filter buttons at the top right](images/toggle-remove-filter.png)
-**On a phone**, everything stacks into one column. Your layout has to work at phone width too.
+**At mobile size**, everything stacks into one column. Your layout has to work at mobile size too.
 
-![The same app on a phone, with the filter buttons under the heading and the cards in one column](images/toggle-remove-filter-mobile.png)
+![The same app at mobile size, with the filter buttons under the heading and the cards in one column](images/toggle-remove-filter-mobile.png)
 
 Each card has a toggle and a Remove button. The selected filter button looks different from the others.
 
@@ -115,9 +115,9 @@ Fill out Part 2 of the `pseudo-code.txt` file.
 - [ ] The extensions are kept in **state**, starting from `data.js`
 - [ ] The `Toggle` from Checkpoint 1 now turns that extension on or off when it is clicked
 - [ ] Every card has a Remove button that removes that card
-- [ ] Three `Button` components filter the list: All, Active and Inactive
+- [ ] **One** `Button` component, used three times, for the All, Active and Inactive filters
 - [ ] The selected filter button looks different
-- [ ] The layout still works at **phone width**
+- [ ] The layout still works at **mobile size**
 - [ ] Comments in your code
 - [ ] You committed with meaningful messages, pushed, and deployed
 
